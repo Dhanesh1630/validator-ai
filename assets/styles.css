@@ -1,0 +1,20 @@
+/* Shared app styles for idea-validator-agent */
+
+:root {
+    --brand-primary: #4f46e5;
+    --brand-accent: #06b6d4;
+    --bg-surface: #ffffff;
+    --text-primary: #0f172a;
+    --text-muted: #64748b;
+}
+.chat-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.chat-bubble {
+    border-radius: 16px;
+    padding: 14px 18px;
+}
+
+/* Keep this file as the central style source if you later load external CSS in Streamlit. */
